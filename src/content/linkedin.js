@@ -1,11 +1,11 @@
-// Perfil do LinkedIn do Daniel, do jeito que estava em 23/10/2026 (linkedin.com/in/daniel-oliveira14),
+// Perfil do LinkedIn do Daniel (linkedin.com/in/danielolvz; título e experiência atualizados em 11/12/2026),
 // para a TV (src/screens/TvScreen.jsx e a textura em repouso, room/textures.js). O LinkedIn não tem
 // API pública para isso: quando o perfil mudar, atualize aqui. Em PT o texto é o do perfil; em EN,
 // a tradução (o título já é em inglês no perfil e fica igual nos dois).
 import photo from './linkedin-foto.jpg';
 
 const HEADLINE =
-    'Software Engineering - Full Stack Developer at Teknisa, working on the Retail module. Mainly interested in full stack development, AI applied to real products and integration between systems.';
+    'Software Engineering - Full Stack Developer (Java, Spring Boot, React, TypeScript). Mainly interested in AI applied to real products and integration between systems. Open to internship opportunities.';
 const TEKNISA_URL = 'https://www.teknisa.com/';
 const udemy = (id) => `https://www.udemy.com/certificate/${id}/`;
 
@@ -67,10 +67,10 @@ export const linkedinPt = {
             role: 'Desenvolvedor full stack',
             type: 'Estágio',
             start: '2026-06',
-            end: null,
+            end: '2026-12',
             place: 'Belo Horizonte, Minas Gerais, Brasil · Híbrido',
             description:
-                'Atuo no módulo de Retail, na Frente de Caixa (PDV), desenvolvendo e mantendo sistemas em produção usados por operações de varejo e food service.',
+                'Atuei no módulo de Retail, na Frente de Caixa (PDV), desenvolvendo e mantendo sistemas em produção usados por operações de varejo e food service.',
             bullets: [
                 'Desenvolvimento full stack com PHP, JavaScript e os frameworks Zeedhi e Zeedhi Next (Vue.js + TypeScript);',
                 'Implementação de novas funcionalidades e regras de negócio para o PDV, do back-end à interface;',
@@ -204,7 +204,7 @@ export const linkedinEn = {
             type: 'Internship',
             place: 'Belo Horizonte, Minas Gerais, Brazil · Hybrid',
             description:
-                'I work on the Retail module, on the point of sale (POS), building and maintaining production systems used by retail and food service operations.',
+                'I worked on the Retail module, on the point of sale (POS), building and maintaining production systems used by retail and food service operations.',
             bullets: [
                 'Full stack development with PHP, JavaScript and the Zeedhi and Zeedhi Next frameworks (Vue.js + TypeScript);',
                 'New features and business rules for the POS, from back end to interface;',

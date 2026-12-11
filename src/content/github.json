@@ -1,5 +1,5 @@
 {
-    "fetchedAt": "2026-11-13T00:00:11.764Z",
+    "fetchedAt": "2026-12-11T18:45:04.821Z",
     "user": {
         "login": "Danielolv14",
         "name": "danielolv.dev",
@@ -69,7 +69,7 @@
                 "windows"
             ],
             "created": "2026-11-08T16:48:42Z",
-            "pushed": "2026-11-12T02:03:19Z"
+            "pushed": "2026-11-16T00:23:19Z"
         },
         {
             "name": "pokedex-kanto",
@@ -119,7 +119,7 @@
             "stars": 1,
             "topics": [],
             "created": "2026-10-06T14:39:30Z",
-            "pushed": "2026-11-12T23:37:44Z"
+            "pushed": "2026-11-13T00:00:41Z"
         },
         {
             "name": "CandidatosTse-with-Thymeleaf",
@@ -216,148 +216,8 @@
     ],
     "calendar": {
         "source": "page",
-        "total": 316,
+        "total": 320,
         "days": [
-            {
-                "date": "2025-11-09",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-10",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-11",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-12",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-13",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-14",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-15",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-16",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-17",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-18",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-19",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-20",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-21",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-22",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-23",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-24",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-25",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-26",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-27",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-28",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-29",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-11-30",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-12-01",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-12-02",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-12-03",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-12-04",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-12-05",
-                "count": 0,
-                "level": 0
-            },
-            {
-                "date": "2025-12-06",
-                "count": 0,
-                "level": 0
-            },
             {
                 "date": "2025-12-07",
                 "count": 0,
@@ -2060,11 +1920,151 @@
             },
             {
                 "date": "2026-11-12",
-                "count": 2,
+                "count": 4,
                 "level": 1
             },
             {
                 "date": "2026-11-13",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-14",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-15",
+                "count": 2,
+                "level": 1
+            },
+            {
+                "date": "2026-11-16",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-17",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-18",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-19",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-20",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-21",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-22",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-23",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-24",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-25",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-26",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-27",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-28",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-29",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-11-30",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-01",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-02",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-03",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-04",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-05",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-06",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-07",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-08",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-09",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-10",
+                "count": 0,
+                "level": 0
+            },
+            {
+                "date": "2026-12-11",
                 "count": 0,
                 "level": 0
             }

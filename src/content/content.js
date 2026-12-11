@@ -173,12 +173,12 @@ const EXPERIENCES = [
         org: 'Teknisa',
         url: 'https://www.teknisa.com/',
         start: '2026-06',
-        end: null,
+        end: '2026-12',
         tech: ['PHP', 'JavaScript', 'Vue.js', 'TypeScript', 'Zeedhi', 'SQL Server', 'PostgreSQL'],
         pt: {
             role: 'Desenvolvedor Full Stack (estágio)',
             description:
-                'Desenvolvo do back-end à interface na Frente de Caixa (PDV) do módulo de Retail, um sistema em produção usado por operações de varejo e food service: mesa, comanda, balcão e delivery, com emissão de NFC-e e NF-e.',
+                'Desenvolvi do back-end à interface na Frente de Caixa (PDV) do módulo de Retail, um sistema em produção usado por operações de varejo e food service: mesa, comanda, balcão e delivery, com emissão de NFC-e e NF-e.',
             highlights: [
                 'Troca de produto em mesa e comanda, com liberação por supervisor e log de auditoria',
                 'Desconto manual por produto na venda balcão',
@@ -192,7 +192,7 @@ const EXPERIENCES = [
         en: {
             role: 'Full Stack Developer (intern)',
             description:
-                'I work from back end to interface on the Retail module point of sale (POS), a production system used by retail and food service operations: tables, tabs, counter and delivery, issuing NFC-e and NF-e electronic invoices.',
+                'I worked from back end to interface on the Retail module point of sale (POS), a production system used by retail and food service operations: tables, tabs, counter and delivery, issuing NFC-e and NF-e electronic invoices.',
             highlights: [
                 'Product swap on tables and tabs, with supervisor approval and an audit log',
                 'Manual per-item discount on counter sales',
@@ -265,8 +265,8 @@ export const content = {
             role: 'Desenvolvedor Full Stack · Estudante de Engenharia de Software',
             readIn: 'Ler em',
             bio: [
-                'Sou estagiário Full Stack na Teknisa, no PDV de varejo e food service (um sistema em produção, com NFC-e e NF-e), e estudante de Engenharia de Software na PUC Minas, no 4º período.',
-                'Fora do estágio, construo projetos completos com Java, Spring Boot, React e TypeScript, do banco ao deploy: um sistema financeiro que uso de verdade, um app que bloqueia as distrações enquanto eu estudo e este quarto em 3D. Me considero full stack, sou curioso por IA e quero levá-la cada vez mais para produtos de verdade.'
+                'Sou estudante de Engenharia de Software na PUC Minas, no 4º período, e fui estagiário Full Stack na Teknisa de junho a dezembro de 2026, no PDV de varejo e food service (um sistema em produção, com NFC-e e NF-e). Estou em busca de um novo estágio.',
+                'Também construo projetos completos com Java, Spring Boot, React e TypeScript, do banco ao deploy: um sistema financeiro que uso de verdade, um app que bloqueia as distrações enquanto eu estudo e este quarto em 3D. Me considero full stack, sou curioso por IA e quero levá-la cada vez mais para produtos de verdade.'
             ],
             educationTitle: 'Formação e certificados',
             education: [
@@ -387,11 +387,7 @@ export const content = {
             notesApp: 'Notas',
             noteTitle: 'Sobre mim',
             // linhas já quebradas: a textura do celular escreve exatamente as mesmas
-            noteLines: [
-                'Estudante de Engenharia de Software na',
-                'PUC Minas e estagiário Full Stack na',
-                'Teknisa. Full stack e curioso por IA.'
-            ],
+            noteLines: ['Estudante de Engenharia de Software na', 'PUC Minas. Full stack, curioso por IA.', 'Em busca de um novo estágio.'],
             search: 'Pesquisar',
             copyEmail: 'Copiar e-mail',
             emailCopied: 'E-mail copiado',
@@ -466,8 +462,8 @@ export const content = {
             role: 'Full Stack Developer · Software Engineering student',
             readIn: 'Read in',
             bio: [
-                "I'm a Full Stack intern at Teknisa, working on a retail and food service point of sale (a production system that issues NFC-e and NF-e invoices), and a Software Engineering student at PUC Minas, in my 4th semester.",
-                'Outside the internship I build complete projects with Java, Spring Boot, React and TypeScript, from database to deploy: a financial system I actually use, an app that blocks distractions while I study and this 3D room. I see myself as full stack, I am curious about AI and I want to bring it into real products more and more.'
+                "I'm a Software Engineering student at PUC Minas, in my 4th semester, and I was a Full Stack intern at Teknisa from June to December 2026, working on a retail and food service point of sale (a production system that issues NFC-e and NF-e invoices). I'm looking for a new internship.",
+                'I also build complete projects with Java, Spring Boot, React and TypeScript, from database to deploy: a financial system I actually use, an app that blocks distractions while I study and this 3D room. I see myself as full stack, I am curious about AI and I want to bring it into real products more and more.'
             ],
             educationTitle: 'Education & certificates',
             education: [
@@ -580,11 +576,7 @@ export const content = {
             today: 'Today',
             notesApp: 'Notes',
             noteTitle: 'About me',
-            noteLines: [
-                'Software Engineering student at PUC',
-                'Minas and Full Stack intern at Teknisa.',
-                'Full stack and curious about AI.'
-            ],
+            noteLines: ['Software Engineering student at PUC', 'Minas. Full stack, curious about AI.', 'Looking for a new internship.'],
             search: 'Search',
             copyEmail: 'Copy email',
             emailCopied: 'Email copied',
